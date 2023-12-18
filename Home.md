@@ -1,26 +1,26 @@
 # Bienvenue sur le wiki MLOPS!
 
 ## Cloner son repository
-git clone https://github.com/AxoulDeci/MLOPS.git
+`git clone https://github.com/AxoulDeci/MLOPS.git`
 
 
 ## Les commandes à connaître
 ### Commandes de bases :
 
-git pull #**IMPORTANT /!\** récupérer les modifications des collaborateurs avant toute modification de fichiers
+`git pull` _IMPORTANT /!\ récupérer les modifications des collaborateurs avant toute modification de fichiers_
 
-git status #trace les modifications des fichiers dans le repository
+`git status` _trace les modifications des fichiers dans le repository_
 
-git add . #permet d'indexer toutes modifications
+`git add .` _permet d'indexer toutes modifications_
 
-git commit -m "USER : message" #sauvegarde les modifications avec un message contenant le USER
+`git commit -m "USER : message"` _sauvegarde les modifications avec un message contenant le USER_
 
-git push -u origin branch #branch doit être remplacé par le nom de la branche, cette commande pousse le contenu des commits dans le repository
+`git push -u origin branch` _branch doit être remplacé par le nom de la branche, cette commande pousse le contenu des commits dans le repository_
 
 ### Création d'une branche
-git branch -M "nom de la branche" #création d'une nouvelle branche locale
+`git branch -M "nom de la branche"` _création d'une nouvelle branche locale_
 
-git remote add origin https://github.com/AxoulDeci/MLOPS.git #une fois placé sur la branche cette commande permet d'ajouter la branche au repository
+`git remote add origin https://github.com/AxoulDeci/MLOPS.git` _une fois placé sur la branche cette commande permet d'ajouter la branche au repository_
 
 ## Organisation du repository
 3 notesbooks : 
