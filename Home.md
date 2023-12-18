@@ -27,6 +27,15 @@
 
 `git branch --list` _permet de lister les branches du repository_
 
+## Bonnes pratiques de développement
+
+* Ma pull request fusionne ma branche vers main
+* Mes librairies sont définit au début de mon code
+* Mon code s'exécute sans erreurs
+* Mon code est convenablement commenté
+* Mon code respecte les normes de nommages
+* Aucune ligne de mon code ne dépasse 79 caractère
+* Chaque fonction contient un Docstring
 
 ## Organisation du repository
 3 notesbooks : 
@@ -37,3 +46,6 @@
 Un fichier README.md
 
 Un fichier Requirements.txt contenant tout les packages importé et leur version
+
+
+
