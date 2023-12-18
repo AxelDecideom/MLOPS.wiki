@@ -7,6 +7,8 @@ git clone https://github.com/AxoulDeci/MLOPS.git
 ## Les commandes à connaître
 ### Commandes de bases :
 
+git pull #**IMPORTANT /!\** récupérer les modifications des collaborateurs avant toute modification de fichiers
+
 git status #trace les modifications des fichiers dans le repository
 
 git add . #permet d'indexer toutes modifications
