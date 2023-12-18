@@ -17,10 +17,16 @@
 
 `git push -u origin branch` _branch doit être remplacé par le nom de la branche, cette commande pousse le contenu des commits dans le repository_
 
-### Création d'une branche
+### Commandes navigation et manipulation des branches
+
+`git switch "nom de la branche"`  _Déplacement dans une branche_
+
 `git branch -M "nom de la branche"` _création d'une nouvelle branche locale_
 
 `git remote add origin https://github.com/AxoulDeci/MLOPS.git` _une fois placé sur la branche cette commande permet d'ajouter la branche au repository_
+
+`git branch --list` _permet de lister les branches du repository_
+
 
 ## Organisation du repository
 3 notesbooks : 
