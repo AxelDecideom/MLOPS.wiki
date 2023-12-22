@@ -11,6 +11,8 @@
 
 `git status` _trace les modifications des fichiers dans le repository_
 
+`git restore <filename>` _ne prend pas en compte les modifications du fichier précisé avant l'indexation_
+
 `git add .` _permet d'indexer toutes modifications_
 
 `git commit -m "USER : message"` _sauvegarde les modifications avec un message contenant le USER_
